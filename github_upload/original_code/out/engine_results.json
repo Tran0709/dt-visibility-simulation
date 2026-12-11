@@ -1,0 +1,225 @@
+{
+ "params": {
+  "WEEKS": 52,
+  "REPS": 500,
+  "MEAN": 8,
+  "SD": 2
+ },
+ "scenarios": {
+  "Information sharing off (game default)": {
+   "bw_retailer": [
+    1.3511210707561043,
+    0.02425083450690681
+   ],
+   "cost_retailer": [
+    604.858,
+    33.45463295876323
+   ],
+   "bw_wholesaler": [
+    2.7299495046741207,
+    0.1643874218477362
+   ],
+   "cost_wholesaler": [
+    1146.054,
+    67.13548246543493
+   ],
+   "bw_distributor": [
+    6.975335194966405,
+    0.6182292435394167
+   ],
+   "cost_distributor": [
+    1648.26,
+    95.07435002205752
+   ],
+   "bw_manufacturer": [
+    13.695422521518056,
+    1.3144840059556346
+   ],
+   "cost_manufacturer": [
+    1579.776,
+    87.35656075055664
+   ],
+   "total": [
+    4978.948,
+    281.2724304073088
+   ],
+   "endBacklog": [
+    0.13,
+    0.08726214806529836
+   ],
+   "avgStock": [
+    79.47500000000002,
+    4.483530315299228
+   ],
+   "retailerBacklogWeeks": [
+    0.20503846153846164,
+    0.004357047597874491
+   ],
+   "baselinePassThrough": [
+    1210.766,
+    19.539528352875
+   ]
+  },
+  "Sharing with Wholesaler only": {
+   "bw_retailer": [
+    1.2736261704481726,
+    0.014458764077065348
+   ],
+   "cost_retailer": [
+    399.202,
+    20.19495514801575
+   ],
+   "bw_wholesaler": [
+    1.277334084493538,
+    0.03835290472309605
+   ],
+   "cost_wholesaler": [
+    469.768,
+    26.016894303190956
+   ],
+   "bw_distributor": [
+    2.1644985112977646,
+    0.13970743264642868
+   ],
+   "cost_distributor": [
+    710.928,
+    43.85613357249529
+   ],
+   "bw_manufacturer": [
+    3.5167993420014874,
+    0.29266420291950085
+   ],
+   "cost_manufacturer": [
+    703.686,
+    39.72783136034995
+   ],
+   "total": [
+    2283.584,
+    128.55150601792846
+   ],
+   "endBacklog": [
+    0.522,
+    0.3345882159905813
+   ],
+   "avgStock": [
+    36.24061538461538,
+    2.003954097841065
+   ],
+   "retailerBacklogWeeks": [
+    0.17888461538461556,
+    0.00483851634949813
+   ],
+   "baselinePassThrough": [
+    1210.766,
+    19.539528352875
+   ]
+  },
+  "Sharing with whole chain": {
+   "bw_retailer": [
+    1.2419745032857121,
+    0.009701981356240792
+   ],
+   "cost_retailer": [
+    316.82,
+    9.379440254647443
+   ],
+   "bw_wholesaler": [
+    1.1431942978144816,
+    0.015674257362516292
+   ],
+   "cost_wholesaler": [
+    302.232,
+    11.697178380771422
+   ],
+   "bw_distributor": [
+    1.1679728154983207,
+    0.023372774901039877
+   ],
+   "cost_distributor": [
+    299.828,
+    13.77999934508388
+   ],
+   "bw_manufacturer": [
+    1.1559801423218792,
+    0.022382802744453208
+   ],
+   "cost_manufacturer": [
+    267.468,
+    7.371101299176983
+   ],
+   "total": [
+    1186.348,
+    39.34414875486617
+   ],
+   "endBacklog": [
+    1.456,
+    0.411919379095654
+   ],
+   "avgStock": [
+    17.579769230769248,
+    0.4257971078716841
+   ],
+   "retailerBacklogWeeks": [
+    0.16053846153846157,
+    0.004792428960105456
+   ],
+   "baselinePassThrough": [
+    1210.766,
+    19.539528352875
+   ]
+  }
+ },
+ "paired": {
+  "Sharing with Wholesaler only": {
+   "meanDiff": [
+    -2695.364,
+    169.4611722126331
+   ],
+   "shareOfGamesCheaper": 0.964
+  },
+  "Sharing with whole chain": {
+   "meanDiff": [
+    -3792.6,
+    260.0184502259066
+   ],
+   "shareOfGamesCheaper": 0.982
+  }
+ },
+ "spiral": {
+  "No intervention": {
+   "total": 17414,
+   "retailer": 512,
+   "peakM": 460,
+   "peakD": 328,
+   "peakW": 183
+  },
+  "Sharing, Wholesaler only (from week 7)": {
+   "total": 11676,
+   "retailer": 488,
+   "peakM": 292,
+   "peakD": 219,
+   "peakW": 118
+  },
+  "Sharing, whole chain (from week 7)": {
+   "total": 10216,
+   "retailer": 440,
+   "peakM": 80,
+   "peakD": 128,
+   "peakW": 107
+  },
+  "Order ceiling 12 for 4 weeks (from week 7)": {
+   "total": 8520,
+   "retailer": 560,
+   "peakM": 300,
+   "peakD": 223,
+   "peakW": 143
+  },
+  "Ceiling plus whole-chain sharing (from week 7)": {
+   "total": 3933,
+   "retailer": 496,
+   "peakM": 20,
+   "peakD": 48,
+   "peakW": 73
+  }
+ }
+}

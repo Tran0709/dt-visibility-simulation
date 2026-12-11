@@ -1,0 +1,128 @@
+{
+ "params": {
+  "REPS": 500,
+  "randomisation": "dip depth U{1..3}, dip start U{3..5}, dip length U{2..5}, recovery demand ~round(N(8,1.5)) clipped >=2, intervention week U{6..8}; arms paired on seed"
+ },
+ "arms": {
+  "No intervention": {
+   "total": [
+    9071.98,
+    538.6572196406229
+   ],
+   "peakW": [
+    107.1,
+    6.018334045478524
+   ],
+   "peakD": [
+    198.44,
+    11.524331319795381
+   ],
+   "peakM": [
+    270.056,
+    15.805824052336892
+   ]
+  },
+  "Sharing, Wholesaler only": {
+   "total": [
+    5446.85,
+    365.6963413207726
+   ],
+   "peakW": [
+    62.04,
+    4.0420916549695365
+   ],
+   "peakD": [
+    107.184,
+    7.098141237114465
+   ],
+   "peakM": [
+    139.476,
+    9.169242344666607
+   ]
+  },
+  "Sharing, whole chain": {
+   "total": [
+    4616.196,
+    320.7321219026137
+   ],
+   "peakW": [
+    57.21,
+    3.758905856196923
+   ],
+   "peakD": [
+    60.014,
+    3.9561325603375224
+   ],
+   "peakM": [
+    35.874,
+    2.3904505700332606
+   ]
+  },
+  "Order ceiling 12 for 4 weeks": {
+   "total": [
+    5702.18,
+    326.31458129665657
+   ],
+   "peakW": [
+    91.934,
+    5.1771928176302895
+   ],
+   "peakD": [
+    152.186,
+    8.863310174970088
+   ],
+   "peakM": [
+    191.066,
+    11.265051230670904
+   ]
+  },
+  "Ceiling plus whole-chain sharing": {
+   "total": [
+    2588.17,
+    156.80749792789484
+   ],
+   "peakW": [
+    44.188,
+    2.6432420167850306
+   ],
+   "peakD": [
+    33.582,
+    1.9200617338739325
+   ],
+   "peakM": [
+    17.108,
+    0.9764835077137118
+   ]
+  }
+ },
+ "paired": {
+  "Sharing, Wholesaler only": {
+   "meanPctReduction": [
+    40.35422956354845,
+    1.2769942801186251
+   ],
+   "shareOfGamesCheaper": 0.964
+  },
+  "Sharing, whole chain": {
+   "meanPctReduction": [
+    48.42253927184396,
+    1.4392313026543675
+   ],
+   "shareOfGamesCheaper": 0.964
+  },
+  "Order ceiling 12 for 4 weeks": {
+   "meanPctReduction": [
+    31.736160826751927,
+    1.5992894048314419
+   ],
+   "shareOfGamesCheaper": 0.856
+  },
+  "Ceiling plus whole-chain sharing": {
+   "meanPctReduction": [
+    66.27546749939151,
+    1.6014905982669647
+   ],
+   "shareOfGamesCheaper": 0.964
+  }
+ }
+}
